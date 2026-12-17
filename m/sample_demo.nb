@@ -1,0 +1,7 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+Notebook[{
+Cell["Placeholder notebook", "Title"],
+Cell["A test of the hosting, no content.", "Text"],
+Cell[BoxData[RowBox[{"1", "+", "1"}]], "Input"]
+}]

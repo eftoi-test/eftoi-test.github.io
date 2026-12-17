@@ -1,0 +1,2 @@
+KaTeX 0.16.9, vendored 2026-09-16 from https://cdn.jsdelivr.net/npm/katex@0.16.9/dist
+woff2 only.
